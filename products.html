@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - Demosite.com</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <div class="logo">Demosite</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="nav-cta">Get Started</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Our Products</h1>
+      <p class="subtitle">Premium products for every need. Browse our carefully curated collection of quality electronics, accessories, and office supplies.</p>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="section">
+    <div class="container">
+      <!-- Filter Tabs -->
+      <div class="filter-tabs">
+        <button class="filter-tab active" data-category="all">All Products</button>
+        <button class="filter-tab" data-category="electronics">Electronics</button>
+        <button class="filter-tab" data-category="accessories">Accessories</button>
+        <button class="filter-tab" data-category="office">Office & Home</button>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="grid grid-4">
+        <!-- Electronics -->
+        <div class="product-card card" data-category="electronics">
+          <div class="card-image">🖥️</div>
+          <span class="badge badge-success">Best Seller</span>
+          <h3 class="card-title">Pro Wireless Headphones</h3>
+          <p class="card-text">Noise-canceling headphones with 30-hour battery life and premium acoustic drivers. Perfect for daily use.</p>
+          <p style="font-size: 1.25rem; font-weight: 700; color: #2563eb; margin-bottom: 1rem;">$199.99</p>
+          <button class="btn btn-primary btn-block btn-sm">Add to Cart</button>
+        </div>
+
+        <div class="product-card card" data-category="electronics">
+          <div class="card-image">⌚</div>
+          <span class="badge badge-primary">New</span>
+          <h3 class="card-title">Smart Watch Pro</h3>
+          <p class="card-text">Advanced fitness tracking with heart rate monitoring, GPS, and 7-day battery life. Water resistant to 50m.</p>
+          <p style="font-size: 1.25rem; font-weight: 700; color: #2563eb; margin-bottom: 1rem;">$299.99</p>
+          <button class="btn btn-primary btn-block btn-sm">Add to Cart</button>
+        </div>
+
+        <div class="product-card card" data-category="electronics">
+          <div class="card-image">📱</div>
+          <span class="badge badge-warning">Sale</span>
+          <h3 class="card-title">Portable Charger 20K</h3>
+          <p class="card-text">Ultra-compact 20,000mAh portable battery with fast charging support. Charge two devices simultaneously.</p>
+          <p style="font-size: 1.25rem; font-weight: 700; color: #2563eb; margin-bottom: 1rem;">$34.99</p>
+          <button class="btn btn-primary btn-block btn-sm">Add to Cart</button>
+        </div>
+
+        <div class="product-card card" data-category="electronics">
+          <div class="card-image">🎵</div>
+          <h3 class="card-title">Bluetooth Speaker XL</h3>
+          <p class="card-text">360-degree sound with deep bass and 12-hour battery life. IPX7 waterproof for outdoor adventures.</p>
+          <p style="font-size: 1.25rem; font-weight: 700; color: #2563eb; margin-bottom: 1rem;">$89.99</p>
+          <button class="btn btn-primary btn-block btn-sm">Add to Cart</button>
+        </div>
+
+        <!-- Accessories -->
+        <div class="product-card card" data-category="accessories">
+          <div class="card-image">🎧</div>
+          <h3 class="card-title">USB-C Charging Cable</h3>
+          <p class="card-text">High-speed 100W USB-C cable with reinforced connectors. Supports fast charging for all USB-C devices.</p>
+          <p style="font-size: 1.25rem; font-weight: 700; color: #2563eb; margin-bottom: 1rem;">$12.99</p>
+          <button class="btn btn-primary btn-block btn-sm">Add to Cart</button>
+        </div>
+
+        <div class="product-card card" data-category="accessories">
+          <div class="card-image">🧲</div>
+          <span class="badge badge-success">Best Seller</span>
+          <h3 class="card-title">Car Phone Mount</h3>
+          <p class="card-text">Magnetic phone holder with 360-degree rotation. Securely holds any phone, works on dashboards and vents.</p>
+          <p style="font-size: 1.25rem; font-weight: 700; color: #2563eb; margin-bottom: 1rem;">$15.99</p>
+          <button class="btn btn-primary btn-block btn-sm">Add to Cart</button>
+        </div>
+
+        <div class="product-card card" data-category="accessories">
+          <div class="card-image">🎒</div>
+          <h3 class="card-title">Laptop Sleeve 15"</h3>
+          <p class="card-text">Protective neoprene sleeve with padding. Fits laptops up to 15 inches with additional storage pockets.</p>
+          <p style="font-size: 1.25rem; font-weight: 700; color: #2563eb; margin-bottom: 1rem;">$24.99</p>
+          <button class="btn btn-primary btn-block btn-sm">Add to Cart</button>
+        </div>
+
+        <div class="product-card card" data-category="accessories">
+          <div class="card-image">⌨️</div>
+          <h3 class="card-title">Wireless Keyboard</h3>
+          <p class="card-text">Slim keyboard with quiet keys and long battery life. Compatible with Windows and Mac systems.</p>
+          <p style="font-size: 1.25rem; font-weight: 700; color: #2563eb; margin-bottom: 1rem;">$49.99</p>
+          <button class="btn btn-primary btn-block btn-sm">Add to Cart</button>
+        </div>
+
+        <!-- Office & Home -->
+        <div class="product-card card" data-category="office">
+          <div class="card-image">💡</div>
+          <span class="badge badge-primary">New</span>
+          <h3 class="card-title">LED Desk Lamp</h3>
+          <p class="card-text">Adjustable brightness desk lamp with USB charging. Reduces eye strain with flicker-free technology.</p>
+          <p style="font-size: 1.25rem; font-weight: 700; color: #2563eb; margin-bottom: 1rem;">$44.99</p>
+          <button class="btn btn-primary btn-block btn-sm">Add to Cart</button>
+        </div>
+
+        <div class="product-card card" data-category="office">
+          <div class="card-image">📐</div>
+          <h3 class="card-title">Monitor Stand Riser</h3>
+          <p class="card-text">Ergonomic monitor stand with storage drawer. Adjustable height for proper viewing angles and posture.</p>
+          <p style="font-size: 1.25rem; font-weight: 700; color: #2563eb; margin-bottom: 1rem;">$29.99</p>
+          <button class="btn btn-primary btn-block btn-sm">Add to Cart</button>
+        </div>
+
+        <div class="product-card card" data-category="office">
+          <div class="card-image">🗂️</div>
+          <h3 class="card-title">Desktop Organizer</h3>
+          <p class="card-text">Multi-compartment desk organizer for pens, papers, and small items. Keeps your workspace clean and organized.</p>
+          <p style="font-size: 1.25rem; font-weight: 700; color: #2563eb; margin-bottom: 1rem;">$19.99</p>
+          <button class="btn btn-primary btn-block btn-sm">Add to Cart</button>
+        </div>
+
+        <div class="product-card card" data-category="office">
+          <div class="card-image">✏️</div>
+          <span class="badge badge-warning">Sale</span>
+          <h3 class="card-title">Premium Pen Set (10-Pack)</h3>
+          <p class="card-text">Smooth writing gel pens with comfortable grip. Perfect for work, school, or daily note-taking.</p>
+          <p style="font-size: 1.25rem; font-weight: 700; color: #2563eb; margin-bottom: 1rem;">$9.99</p>
+          <button class="btn btn-primary btn-block btn-sm">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ CTA -->
+  <section class="section alt-bg">
+    <div class="container" style="text-align: center;">
+      <h2>Questions About Our Products?</h2>
+      <p>Check out our FAQ section for answers to common questions about products, shipping, returns, and more.</p>
+      <a href="faq.html" class="btn btn-primary" style="margin-top: 1rem;">Visit FAQ</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="grid grid-3">
+        <div class="footer-section">
+          <h4>Company</h4>
+          <a href="about.html">About Us</a>
+          <a href="#careers">Careers</a>
+          <a href="#press">Press</a>
+          <a href="#blog">Blog</a>
+        </div>
+
+        <div class="footer-section">
+          <h4>Support</h4>
+          <a href="contact.html">Contact Us</a>
+          <a href="faq.html">FAQ</a>
+          <a href="#returns">Returns & Refunds</a>
+          <a href="#shipping">Shipping Info</a>
+        </div>
+
+        <div class="footer-section">
+          <h4>Contact Info</h4>
+          <div class="footer-contact">
+            <p>📧 support@demosite.com</p>
+            <p>📞 1-800-DEMO-123</p>
+            <p>🕐 Mon-Fri: 8am-8pm EST</p>
+            <p>Sat-Sun: 10am-6pm EST</p>
+          </div>
+          <div class="social-icons">
+            <a href="#facebook" class="social-icon">f</a>
+            <a href="#twitter" class="social-icon">𝕏</a>
+            <a href="#linkedin" class="social-icon">in</a>
+            <a href="#instagram" class="social-icon">📷</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Demosite.com. All rights reserved. | <a href="#privacy" style="color: #b3b3b3;">Privacy Policy</a> | <a href="#terms" style="color: #b3b3b3;">Terms of Service</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Demosite.com</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <div class="logo">Demosite</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="contact.html" class="nav-cta">Get Started</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p class="subtitle">We'd love to hear from you. Get in touch with our support team, and we'll respond within 24 hours.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2">
+        <!-- Contact Form -->
+        <div>
+          <h2>Send us a Message</h2>
+          <form id="contactForm">
+            <div class="success-message" id="formSuccess"></div>
+            
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="order">Order Number (optional)</label>
+              <input type="text" id="order" name="order" placeholder="e.g., ORD-123456">
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <select id="subject" name="subject" required>
+                <option value="">Select a subject...</option>
+                <option value="order-issue">Order Issue</option>
+                <option value="product-question">Product Question</option>
+                <option value="return-refund">Return / Refund</option>
+                <option value="shipping">Shipping Issue</option>
+                <option value="billing">Billing Question</option>
+                <option value="general">General Inquiry</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" required placeholder="Please describe your issue or question..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            <p style="font-size: 0.9rem; color: #4b5563; margin-top: 1rem;">We typically respond within 24 hours. For urgent issues, please call us directly.</p>
+          </form>
+        </div>
+
+        <!-- Contact Methods -->
+        <div>
+          <h2>Other Ways to Reach Us</h2>
+          
+          <div class="card" style="margin-bottom: 1.5rem;">
+            <div class="card-image">📧</div>
+            <h3 class="card-title">Email Support</h3>
+            <p class="card-text">Send us an email and we'll respond within 24 hours. For urgent matters, phone support is faster.</p>
+            <p style="font-weight: 600; color: #2563eb;">support@demosite.com</p>
+          </div>
+
+          <div class="card" style="margin-bottom: 1.5rem;">
+            <div class="card-image">📞</div>
+            <h3 class="card-title">Phone Support</h3>
+            <p class="card-text">Speak with our support team directly. Available Monday-Sunday during business hours.</p>
+            <p style="font-weight: 600; color: #2563eb;">1-800-DEMO-123</p>
+            <p style="font-size: 0.9rem; color: #4b5563;">Mon-Fri: 8am-8pm EST<br>Sat-Sun: 10am-6pm EST</p>
+          </div>
+
+          <div class="card">
+            <div class="card-image">💬</div>
+            <h3 class="card-title">Live Chat</h3>
+            <p class="card-text">Chat with our support agents in real-time. Available during business hours. Click the chat icon in the bottom right.</p>
+            <button class="btn btn-primary btn-block" style="margin-top: 1rem;">Start Chat</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Business Hours -->
+  <section class="section alt-bg">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: 2rem;">Business Hours</h2>
+      <table style="max-width: 500px; margin: 0 auto;">
+        <thead>
+          <tr>
+            <th style="text-align: left;">Day</th>
+            <th style="text-align: left;">Hours</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Monday</strong></td>
+            <td>8:00 AM - 8:00 PM EST</td>
+          </tr>
+          <tr>
+            <td><strong>Tuesday</strong></td>
+            <td>8:00 AM - 8:00 PM EST</td>
+          </tr>
+          <tr>
+            <td><strong>Wednesday</strong></td>
+            <td>8:00 AM - 8:00 PM EST</td>
+          </tr>
+          <tr>
+            <td><strong>Thursday</strong></td>
+            <td>8:00 AM - 8:00 PM EST</td>
+          </tr>
+          <tr>
+            <td><strong>Friday</strong></td>
+            <td>8:00 AM - 8:00 PM EST</td>
+          </tr>
+          <tr>
+            <td><strong>Saturday</strong></td>
+            <td>10:00 AM - 6:00 PM EST</td>
+          </tr>
+          <tr>
+            <td><strong>Sunday</strong></td>
+            <td>10:00 AM - 6:00 PM EST</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="text-align: center; margin-top: 1rem; color: #4b5563; font-size: 0.9rem;">
+        <strong>Note:</strong> We're closed on major US holidays. Emergency support may be available by phone.
+      </p>
+    </div>
+  </section>
+
+  <!-- Location -->
+  <section class="section">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: 2rem;">Our Location</h2>
+      <div class="map-placeholder">📍 Our Location</div>
+      <div style="margin-top: 2rem; text-align: center;">
+        <h3>Demosite Headquarters</h3>
+        <p>123 Commerce Street<br>New York, NY 10001<br>United States</p>
+        <p style="color: #4b5563; font-size: 0.95rem;">We're located in downtown Manhattan with easy access via public transportation and ample parking.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Link -->
+  <section class="section alt-bg">
+    <div class="container" style="text-align: center;">
+      <h2>Didn't Find What You're Looking For?</h2>
+      <p style="margin-bottom: 1.5rem;">Check out our FAQ section for answers to common questions about products, shipping, returns, and more.</p>
+      <a href="faq.html" class="btn btn-primary">Visit FAQ</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="grid grid-3">
+        <div class="footer-section">
+          <h4>Company</h4>
+          <a href="about.html">About Us</a>
+          <a href="#careers">Careers</a>
+          <a href="#press">Press</a>
+          <a href="#blog">Blog</a>
+        </div>
+
+        <div class="footer-section">
+          <h4>Support</h4>
+          <a href="contact.html">Contact Us</a>
+          <a href="faq.html">FAQ</a>
+          <a href="#returns">Returns & Refunds</a>
+          <a href="#shipping">Shipping Info</a>
+        </div>
+
+        <div class="footer-section">
+          <h4>Contact Info</h4>
+          <div class="footer-contact">
+            <p>📧 support@demosite.com</p>
+            <p>📞 1-800-DEMO-123</p>
+            <p>🕐 Mon-Fri: 8am-8pm EST</p>
+            <p>Sat-Sun: 10am-6pm EST</p>
+          </div>
+          <div class="social-icons">
+            <a href="#facebook" class="social-icon">f</a>
+            <a href="#twitter" class="social-icon">𝕏</a>
+            <a href="#linkedin" class="social-icon">in</a>
+            <a href="#instagram" class="social-icon">📷</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Demosite.com. All rights reserved. | <a href="#privacy" style="color: #b3b3b3;">Privacy Policy</a> | <a href="#terms" style="color: #b3b3b3;">Terms of Service</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
