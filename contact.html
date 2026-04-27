@@ -1,13 +1,19 @@
+<!-- 
+  CONTACT.HTML - Customer contact and support page
+  Contains contact form and multiple ways for customers to reach support team.
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Document meta information -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact Us - Demosite.com</title>
+  <!-- Link to external stylesheet -->
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <!-- Navigation -->
+  <!-- Navigation: Primary site navigation bar -->
   <nav>
     <div class="nav-container">
       <div class="logo">Demosite</div>
@@ -28,42 +34,52 @@
     </div>
   </nav>
 
-  <!-- Hero Section -->
+  <!-- Hero Section: Page header with contact information -->
   <section class="hero">
     <div class="container">
+      <!-- Page title -->
       <h1>Contact Us</h1>
+      <!-- Contact support statement -->
       <p class="subtitle">We'd love to hear from you. Get in touch with our support team, and we'll respond within 24 hours.</p>
     </div>
   </section>
 
-  <!-- Contact Section -->
+  <!-- Contact Section: Two-column layout with form and contact information -->
   <section class="section">
     <div class="container">
       <div class="grid grid-2">
-        <!-- Contact Form -->
+        <!-- Contact Form: Left column with message submission form -->
         <div>
+          <!-- Form heading -->
           <h2>Send us a Message</h2>
+          <!-- Contact form with ID for JavaScript handling -->
           <form id="contactForm">
+            <!-- Success message container (hidden by default, shown after form submission) -->
             <div class="success-message" id="formSuccess"></div>
             
+            <!-- Name input field -->
             <div class="form-group">
               <label for="name">Full Name *</label>
               <input type="text" id="name" name="name" required>
             </div>
 
+            <!-- Email input field -->
             <div class="form-group">
               <label for="email">Email Address *</label>
               <input type="email" id="email" name="email" required>
             </div>
 
+            <!-- Optional order number field for order-specific inquiries -->
             <div class="form-group">
               <label for="order">Order Number (optional)</label>
               <input type="text" id="order" name="order" placeholder="e.g., ORD-123456">
             </div>
 
+            <!-- Subject dropdown for categorizing inquiries -->
             <div class="form-group">
               <label for="subject">Subject *</label>
               <select id="subject" name="subject" required>
+                <!-- Subject options for filtering inquiries -->
                 <option value="">Select a subject...</option>
                 <option value="order-issue">Order Issue</option>
                 <option value="product-question">Product Question</option>
@@ -75,27 +91,35 @@
               </select>
             </div>
 
+            <!-- Message textarea for detailed message content -->
             <div class="form-group">
               <label for="message">Message *</label>
               <textarea id="message" name="message" required placeholder="Please describe your issue or question..."></textarea>
             </div>
 
+            <!-- Form submission button -->
             <button type="submit" class="btn btn-primary btn-block">Send Message</button>
             <p style="font-size: 0.9rem; color: #4b5563; margin-top: 1rem;">We typically respond within 24 hours. For urgent issues, please call us directly.</p>
           </form>
         </div>
 
-        <!-- Contact Methods -->
+        <!-- Contact Methods: Right column with alternative contact options -->
         <div>
+          <!-- Subheading for contact alternatives -->
           <h2>Other Ways to Reach Us</h2>
           
+          <!-- Email support card -->
           <div class="card" style="margin-bottom: 1.5rem;">
             <div class="card-image">📧</div>
+            <!-- Card title -->
             <h3 class="card-title">Email Support</h3>
+            <!-- Support description -->
             <p class="card-text">Send us an email and we'll respond within 24 hours. For urgent matters, phone support is faster.</p>
+            <!-- Contact email -->
             <p style="font-weight: 600; color: #2563eb;">support@demosite.com</p>
           </div>
 
+          <!-- Phone support card -->
           <div class="card" style="margin-bottom: 1.5rem;">
             <div class="card-image">📞</div>
             <h3 class="card-title">Phone Support</h3>

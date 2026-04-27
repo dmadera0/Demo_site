@@ -1,13 +1,20 @@
+<!-- 
+  FAQ.HTML - Frequently Asked Questions page
+  Contains collapsible accordion sections with common customer questions
+  organized by topic to help self-serve customer support.
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Document meta information -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>FAQ - Demosite.com</title>
+  <!-- Link to external stylesheet -->
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <!-- Navigation -->
+  <!-- Navigation: Primary site navigation bar -->
   <nav>
     <div class="nav-container">
       <div class="logo">Demosite</div>
@@ -28,30 +35,39 @@
     </div>
   </nav>
 
-  <!-- Hero Section -->
+  <!-- Hero Section: Page header with main title -->
   <section class="hero">
     <div class="container">
+      <!-- Page title -->
       <h1>Frequently Asked Questions</h1>
+      <!-- Description and link to contact form -->
       <p class="subtitle">Find answers to common questions about orders, shipping, returns, and more. Can't find what you're looking for? <a href="contact.html">Contact our support team.</a></p>
     </div>
   </section>
 
-  <!-- FAQ Section -->
+  <!-- FAQ Section: Accordion-based Q&A organized by topic -->
   <section class="section">
     <div class="container">
-      <!-- Orders & Shipping -->
+      <!-- Orders & Shipping Category -->
+      <!-- Category heading -->
       <h2>Orders & Shipping</h2>
       
+      <!-- Accordion item 1: How to place order -->
+      <!-- Accordion item 2: Shipping times -->
       <div class="accordion">
         <button class="accordion-header">
+          <!-- Question text -->
           <span>How do I place an order?</span>
+          <!-- Accordion toggle icon -->
           <span class="accordion-icon">⌄</span>
         </button>
+        <!-- Answer content (hidden by default, shown when expanded) -->
         <div class="accordion-body">
           <p>Placing an order is easy! Browse our products, click "Add to Cart" for items you want, then proceed to checkout. Enter your shipping address and payment information, and your order will be submitted. You'll receive an order confirmation email with tracking information within 24 hours.</p>
         </div>
       </div>
 
+      <!-- Accordion item: Shipping times -->
       <div class="accordion">
         <button class="accordion-header">
           <span>What are your shipping times?</span>

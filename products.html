@@ -1,13 +1,20 @@
+<!-- 
+  PRODUCTS.HTML - Product catalog page
+  Displays all available products with category filtering capabilities
+  and detailed product information cards.
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Document meta information -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Products - Demosite.com</title>
+  <!-- Link to external stylesheet -->
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <!-- Navigation -->
+  <!-- Navigation: Primary site navigation bar -->
   <nav>
     <div class="nav-container">
       <div class="logo">Demosite</div>
@@ -28,18 +35,21 @@
     </div>
   </nav>
 
-  <!-- Hero Section -->
+  <!-- Hero Section: Page header with product description -->
   <section class="hero">
     <div class="container">
+      <!-- Page title -->
       <h1>Our Products</h1>
+      <!-- Product collection description -->
       <p class="subtitle">Premium products for every need. Browse our carefully curated collection of quality electronics, accessories, and office supplies.</p>
     </div>
   </section>
 
-  <!-- Products Section -->
+  <!-- Products Section: Main catalog with filtering and product display -->
   <section class="section">
     <div class="container">
-      <!-- Filter Tabs -->
+      <!-- Filter Tabs: Buttons to filter products by category -->
+      <!-- Category filter buttons with data attributes for JavaScript filtering -->
       <div class="filter-tabs">
         <button class="filter-tab active" data-category="all">All Products</button>
         <button class="filter-tab" data-category="electronics">Electronics</button>
@@ -47,27 +57,43 @@
         <button class="filter-tab" data-category="office">Office & Home</button>
       </div>
 
-      <!-- Product Grid -->
+      <!-- Product Grid: Responsive grid layout with all product cards -->
+      <!-- Four-column grid for product cards -->
       <div class="grid grid-4">
-        <!-- Electronics -->
+        <!-- ELECTRONICS CATEGORY -->
+        <!-- Product Card 1: Pro Wireless Headphones -->
         <div class="product-card card" data-category="electronics">
+          <!-- Product icon -->
           <div class="card-image">🖥️</div>
+          <!-- Badge status -->
           <span class="badge badge-success">Best Seller</span>
+          <!-- Product name -->
           <h3 class="card-title">Pro Wireless Headphones</h3>
+          <!-- Product description -->
           <p class="card-text">Noise-canceling headphones with 30-hour battery life and premium acoustic drivers. Perfect for daily use.</p>
+          <!-- Product price -->
           <p style="font-size: 1.25rem; font-weight: 700; color: #2563eb; margin-bottom: 1rem;">$199.99</p>
+          <!-- Add to cart button -->
           <button class="btn btn-primary btn-block btn-sm">Add to Cart</button>
         </div>
 
+        <!-- Product Card 2: Smart Watch Pro -->
         <div class="product-card card" data-category="electronics">
+          <!-- Product icon -->
           <div class="card-image">⌚</div>
+          <!-- Badge status -->
           <span class="badge badge-primary">New</span>
+          <!-- Product name -->
           <h3 class="card-title">Smart Watch Pro</h3>
+          <!-- Product description -->
           <p class="card-text">Advanced fitness tracking with heart rate monitoring, GPS, and 7-day battery life. Water resistant to 50m.</p>
+          <!-- Product price -->
           <p style="font-size: 1.25rem; font-weight: 700; color: #2563eb; margin-bottom: 1rem;">$299.99</p>
+          <!-- Add to cart button -->
           <button class="btn btn-primary btn-block btn-sm">Add to Cart</button>
         </div>
 
+        <!-- Product Card 3: Portable Charger -->
         <div class="product-card card" data-category="electronics">
           <div class="card-image">📱</div>
           <span class="badge badge-warning">Sale</span>
@@ -85,18 +111,28 @@
           <button class="btn btn-primary btn-block btn-sm">Add to Cart</button>
         </div>
 
-        <!-- Accessories -->
+        <!-- ACCESSORIES CATEGORY -->
+        <!-- Product Card: USB-C Charging Cable -->
         <div class="product-card card" data-category="accessories">
+          <!-- Product icon -->
           <div class="card-image">🎧</div>
+          <!-- Product name -->
           <h3 class="card-title">USB-C Charging Cable</h3>
+          <!-- Product description -->
           <p class="card-text">High-speed 100W USB-C cable with reinforced connectors. Supports fast charging for all USB-C devices.</p>
+          <!-- Product price -->
           <p style="font-size: 1.25rem; font-weight: 700; color: #2563eb; margin-bottom: 1rem;">$12.99</p>
+          <!-- Add to cart button -->
           <button class="btn btn-primary btn-block btn-sm">Add to Cart</button>
         </div>
 
+        <!-- Product Card: Car Phone Mount -->
         <div class="product-card card" data-category="accessories">
+          <!-- Product icon -->
           <div class="card-image">🧲</div>
+          <!-- Badge status -->
           <span class="badge badge-success">Best Seller</span>
+          <!-- Product name -->
           <h3 class="card-title">Car Phone Mount</h3>
           <p class="card-text">Magnetic phone holder with 360-degree rotation. Securely holds any phone, works on dashboards and vents.</p>
           <p style="font-size: 1.25rem; font-weight: 700; color: #2563eb; margin-bottom: 1rem;">$15.99</p>
