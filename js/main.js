@@ -151,7 +151,7 @@ function initProductFilters() {
         } else {
           /* Fade out and hide products that don't match */
           card.style.opacity = '0';
-          setTimeout(() {
+          setTimeout(() => {
             card.style.display = 'none';
           }, 300);
         }
